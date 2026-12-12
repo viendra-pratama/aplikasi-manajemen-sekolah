@@ -1,1 +1,0 @@
-# aplikasi-manajemen-sekolah
